@@ -1,0 +1,9 @@
+pandas>=2.0
+numpy>=1.24
+langgraph>=0.2
+streamlit>=1.35
+plotly>=5.20
+
+# optional — only needed if you plug in a real LLM (see agents/llm_adapter.py)
+# anthropic
+# openai

@@ -1,0 +1,494 @@
+[
+  {
+    "chan_id": "P-1",
+    "spacecraft": "SMAP",
+    "num_values": 8505,
+    "path": "C:\\Users\\My Computer\\OneDrive\\Desktop\\SentinelOps\\mission-ops-agent\\data\\telemetry\\P-1.csv"
+  },
+  {
+    "chan_id": "S-1",
+    "spacecraft": "SMAP",
+    "num_values": 7331,
+    "path": "C:\\Users\\My Computer\\OneDrive\\Desktop\\SentinelOps\\mission-ops-agent\\data\\telemetry\\S-1.csv"
+  },
+  {
+    "chan_id": "E-1",
+    "spacecraft": "SMAP",
+    "num_values": 8516,
+    "path": "C:\\Users\\My Computer\\OneDrive\\Desktop\\SentinelOps\\mission-ops-agent\\data\\telemetry\\E-1.csv"
+  },
+  {
+    "chan_id": "E-2",
+    "spacecraft": "SMAP",
+    "num_values": 8532,
+    "path": "C:\\Users\\My Computer\\OneDrive\\Desktop\\SentinelOps\\mission-ops-agent\\data\\telemetry\\E-2.csv"
+  },
+  {
+    "chan_id": "E-3",
+    "spacecraft": "SMAP",
+    "num_values": 8307,
+    "path": "C:\\Users\\My Computer\\OneDrive\\Desktop\\SentinelOps\\mission-ops-agent\\data\\telemetry\\E-3.csv"
+  },
+  {
+    "chan_id": "E-4",
+    "spacecraft": "SMAP",
+    "num_values": 8354,
+    "path": "C:\\Users\\My Computer\\OneDrive\\Desktop\\SentinelOps\\mission-ops-agent\\data\\telemetry\\E-4.csv"
+  },
+  {
+    "chan_id": "E-5",
+    "spacecraft": "SMAP",
+    "num_values": 8294,
+    "path": "C:\\Users\\My Computer\\OneDrive\\Desktop\\SentinelOps\\mission-ops-agent\\data\\telemetry\\E-5.csv"
+  },
+  {
+    "chan_id": "E-6",
+    "spacecraft": "SMAP",
+    "num_values": 8300,
+    "path": "C:\\Users\\My Computer\\OneDrive\\Desktop\\SentinelOps\\mission-ops-agent\\data\\telemetry\\E-6.csv"
+  },
+  {
+    "chan_id": "E-7",
+    "spacecraft": "SMAP",
+    "num_values": 8310,
+    "path": "C:\\Users\\My Computer\\OneDrive\\Desktop\\SentinelOps\\mission-ops-agent\\data\\telemetry\\E-7.csv"
+  },
+  {
+    "chan_id": "E-8",
+    "spacecraft": "SMAP",
+    "num_values": 8532,
+    "path": "C:\\Users\\My Computer\\OneDrive\\Desktop\\SentinelOps\\mission-ops-agent\\data\\telemetry\\E-8.csv"
+  },
+  {
+    "chan_id": "E-9",
+    "spacecraft": "SMAP",
+    "num_values": 8302,
+    "path": "C:\\Users\\My Computer\\OneDrive\\Desktop\\SentinelOps\\mission-ops-agent\\data\\telemetry\\E-9.csv"
+  },
+  {
+    "chan_id": "E-10",
+    "spacecraft": "SMAP",
+    "num_values": 8505,
+    "path": "C:\\Users\\My Computer\\OneDrive\\Desktop\\SentinelOps\\mission-ops-agent\\data\\telemetry\\E-10.csv"
+  },
+  {
+    "chan_id": "E-11",
+    "spacecraft": "SMAP",
+    "num_values": 8514,
+    "path": "C:\\Users\\My Computer\\OneDrive\\Desktop\\SentinelOps\\mission-ops-agent\\data\\telemetry\\E-11.csv"
+  },
+  {
+    "chan_id": "E-12",
+    "spacecraft": "SMAP",
+    "num_values": 8512,
+    "path": "C:\\Users\\My Computer\\OneDrive\\Desktop\\SentinelOps\\mission-ops-agent\\data\\telemetry\\E-12.csv"
+  },
+  {
+    "chan_id": "E-13",
+    "spacecraft": "SMAP",
+    "num_values": 8640,
+    "path": "C:\\Users\\My Computer\\OneDrive\\Desktop\\SentinelOps\\mission-ops-agent\\data\\telemetry\\E-13.csv"
+  },
+  {
+    "chan_id": "A-1",
+    "spacecraft": "SMAP",
+    "num_values": 8640,
+    "path": "C:\\Users\\My Computer\\OneDrive\\Desktop\\SentinelOps\\mission-ops-agent\\data\\telemetry\\A-1.csv"
+  },
+  {
+    "chan_id": "D-1",
+    "spacecraft": "SMAP",
+    "num_values": 8509,
+    "path": "C:\\Users\\My Computer\\OneDrive\\Desktop\\SentinelOps\\mission-ops-agent\\data\\telemetry\\D-1.csv"
+  },
+  {
+    "chan_id": "P-2",
+    "spacecraft": "SMAP",
+    "num_values": 8209,
+    "path": "C:\\Users\\My Computer\\OneDrive\\Desktop\\SentinelOps\\mission-ops-agent\\data\\telemetry\\P-2.csv"
+  },
+  {
+    "chan_id": "P-3",
+    "spacecraft": "SMAP",
+    "num_values": 8493,
+    "path": "C:\\Users\\My Computer\\OneDrive\\Desktop\\SentinelOps\\mission-ops-agent\\data\\telemetry\\P-3.csv"
+  },
+  {
+    "chan_id": "D-2",
+    "spacecraft": "SMAP",
+    "num_values": 8595,
+    "path": "C:\\Users\\My Computer\\OneDrive\\Desktop\\SentinelOps\\mission-ops-agent\\data\\telemetry\\D-2.csv"
+  },
+  {
+    "chan_id": "D-3",
+    "spacecraft": "SMAP",
+    "num_values": 8640,
+    "path": "C:\\Users\\My Computer\\OneDrive\\Desktop\\SentinelOps\\mission-ops-agent\\data\\telemetry\\D-3.csv"
+  },
+  {
+    "chan_id": "D-4",
+    "spacecraft": "SMAP",
+    "num_values": 8473,
+    "path": "C:\\Users\\My Computer\\OneDrive\\Desktop\\SentinelOps\\mission-ops-agent\\data\\telemetry\\D-4.csv"
+  },
+  {
+    "chan_id": "A-2",
+    "spacecraft": "SMAP",
+    "num_values": 7914,
+    "path": "C:\\Users\\My Computer\\OneDrive\\Desktop\\SentinelOps\\mission-ops-agent\\data\\telemetry\\A-2.csv"
+  },
+  {
+    "chan_id": "A-3",
+    "spacecraft": "SMAP",
+    "num_values": 8205,
+    "path": "C:\\Users\\My Computer\\OneDrive\\Desktop\\SentinelOps\\mission-ops-agent\\data\\telemetry\\A-3.csv"
+  },
+  {
+    "chan_id": "A-4",
+    "spacecraft": "SMAP",
+    "num_values": 8080,
+    "path": "C:\\Users\\My Computer\\OneDrive\\Desktop\\SentinelOps\\mission-ops-agent\\data\\telemetry\\A-4.csv"
+  },
+  {
+    "chan_id": "G-1",
+    "spacecraft": "SMAP",
+    "num_values": 8469,
+    "path": "C:\\Users\\My Computer\\OneDrive\\Desktop\\SentinelOps\\mission-ops-agent\\data\\telemetry\\G-1.csv"
+  },
+  {
+    "chan_id": "G-2",
+    "spacecraft": "SMAP",
+    "num_values": 7361,
+    "path": "C:\\Users\\My Computer\\OneDrive\\Desktop\\SentinelOps\\mission-ops-agent\\data\\telemetry\\G-2.csv"
+  },
+  {
+    "chan_id": "D-5",
+    "spacecraft": "SMAP",
+    "num_values": 7628,
+    "path": "C:\\Users\\My Computer\\OneDrive\\Desktop\\SentinelOps\\mission-ops-agent\\data\\telemetry\\D-5.csv"
+  },
+  {
+    "chan_id": "D-6",
+    "spacecraft": "SMAP",
+    "num_values": 7884,
+    "path": "C:\\Users\\My Computer\\OneDrive\\Desktop\\SentinelOps\\mission-ops-agent\\data\\telemetry\\D-6.csv"
+  },
+  {
+    "chan_id": "D-7",
+    "spacecraft": "SMAP",
+    "num_values": 7642,
+    "path": "C:\\Users\\My Computer\\OneDrive\\Desktop\\SentinelOps\\mission-ops-agent\\data\\telemetry\\D-7.csv"
+  },
+  {
+    "chan_id": "F-1",
+    "spacecraft": "SMAP",
+    "num_values": 8584,
+    "path": "C:\\Users\\My Computer\\OneDrive\\Desktop\\SentinelOps\\mission-ops-agent\\data\\telemetry\\F-1.csv"
+  },
+  {
+    "chan_id": "P-4",
+    "spacecraft": "SMAP",
+    "num_values": 7783,
+    "path": "C:\\Users\\My Computer\\OneDrive\\Desktop\\SentinelOps\\mission-ops-agent\\data\\telemetry\\P-4.csv"
+  },
+  {
+    "chan_id": "G-3",
+    "spacecraft": "SMAP",
+    "num_values": 7907,
+    "path": "C:\\Users\\My Computer\\OneDrive\\Desktop\\SentinelOps\\mission-ops-agent\\data\\telemetry\\G-3.csv"
+  },
+  {
+    "chan_id": "T-1",
+    "spacecraft": "SMAP",
+    "num_values": 8612,
+    "path": "C:\\Users\\My Computer\\OneDrive\\Desktop\\SentinelOps\\mission-ops-agent\\data\\telemetry\\T-1.csv"
+  },
+  {
+    "chan_id": "T-2",
+    "spacecraft": "SMAP",
+    "num_values": 8625,
+    "path": "C:\\Users\\My Computer\\OneDrive\\Desktop\\SentinelOps\\mission-ops-agent\\data\\telemetry\\T-2.csv"
+  },
+  {
+    "chan_id": "D-8",
+    "spacecraft": "SMAP",
+    "num_values": 7874,
+    "path": "C:\\Users\\My Computer\\OneDrive\\Desktop\\SentinelOps\\mission-ops-agent\\data\\telemetry\\D-8.csv"
+  },
+  {
+    "chan_id": "D-9",
+    "spacecraft": "SMAP",
+    "num_values": 7406,
+    "path": "C:\\Users\\My Computer\\OneDrive\\Desktop\\SentinelOps\\mission-ops-agent\\data\\telemetry\\D-9.csv"
+  },
+  {
+    "chan_id": "F-2",
+    "spacecraft": "SMAP",
+    "num_values": 8626,
+    "path": "C:\\Users\\My Computer\\OneDrive\\Desktop\\SentinelOps\\mission-ops-agent\\data\\telemetry\\F-2.csv"
+  },
+  {
+    "chan_id": "G-4",
+    "spacecraft": "SMAP",
+    "num_values": 7632,
+    "path": "C:\\Users\\My Computer\\OneDrive\\Desktop\\SentinelOps\\mission-ops-agent\\data\\telemetry\\G-4.csv"
+  },
+  {
+    "chan_id": "T-3",
+    "spacecraft": "SMAP",
+    "num_values": 8579,
+    "path": "C:\\Users\\My Computer\\OneDrive\\Desktop\\SentinelOps\\mission-ops-agent\\data\\telemetry\\T-3.csv"
+  },
+  {
+    "chan_id": "D-11",
+    "spacecraft": "SMAP",
+    "num_values": 7431,
+    "path": "C:\\Users\\My Computer\\OneDrive\\Desktop\\SentinelOps\\mission-ops-agent\\data\\telemetry\\D-11.csv"
+  },
+  {
+    "chan_id": "D-12",
+    "spacecraft": "SMAP",
+    "num_values": 7918,
+    "path": "C:\\Users\\My Computer\\OneDrive\\Desktop\\SentinelOps\\mission-ops-agent\\data\\telemetry\\D-12.csv"
+  },
+  {
+    "chan_id": "B-1",
+    "spacecraft": "SMAP",
+    "num_values": 8044,
+    "path": "C:\\Users\\My Computer\\OneDrive\\Desktop\\SentinelOps\\mission-ops-agent\\data\\telemetry\\B-1.csv"
+  },
+  {
+    "chan_id": "G-6",
+    "spacecraft": "SMAP",
+    "num_values": 8640,
+    "path": "C:\\Users\\My Computer\\OneDrive\\Desktop\\SentinelOps\\mission-ops-agent\\data\\telemetry\\G-6.csv"
+  },
+  {
+    "chan_id": "G-7",
+    "spacecraft": "SMAP",
+    "num_values": 8029,
+    "path": "C:\\Users\\My Computer\\OneDrive\\Desktop\\SentinelOps\\mission-ops-agent\\data\\telemetry\\G-7.csv"
+  },
+  {
+    "chan_id": "P-7",
+    "spacecraft": "SMAP",
+    "num_values": 8071,
+    "path": "C:\\Users\\My Computer\\OneDrive\\Desktop\\SentinelOps\\mission-ops-agent\\data\\telemetry\\P-7.csv"
+  },
+  {
+    "chan_id": "R-1",
+    "spacecraft": "SMAP",
+    "num_values": 7244,
+    "path": "C:\\Users\\My Computer\\OneDrive\\Desktop\\SentinelOps\\mission-ops-agent\\data\\telemetry\\R-1.csv"
+  },
+  {
+    "chan_id": "A-5",
+    "spacecraft": "SMAP",
+    "num_values": 4693,
+    "path": "C:\\Users\\My Computer\\OneDrive\\Desktop\\SentinelOps\\mission-ops-agent\\data\\telemetry\\A-5.csv"
+  },
+  {
+    "chan_id": "A-6",
+    "spacecraft": "SMAP",
+    "num_values": 4453,
+    "path": "C:\\Users\\My Computer\\OneDrive\\Desktop\\SentinelOps\\mission-ops-agent\\data\\telemetry\\A-6.csv"
+  },
+  {
+    "chan_id": "A-7",
+    "spacecraft": "SMAP",
+    "num_values": 8631,
+    "path": "C:\\Users\\My Computer\\OneDrive\\Desktop\\SentinelOps\\mission-ops-agent\\data\\telemetry\\A-7.csv"
+  },
+  {
+    "chan_id": "D-13",
+    "spacecraft": "SMAP",
+    "num_values": 7663,
+    "path": "C:\\Users\\My Computer\\OneDrive\\Desktop\\SentinelOps\\mission-ops-agent\\data\\telemetry\\D-13.csv"
+  },
+  {
+    "chan_id": "P-2",
+    "spacecraft": "SMAP",
+    "num_values": 8209,
+    "path": "C:\\Users\\My Computer\\OneDrive\\Desktop\\SentinelOps\\mission-ops-agent\\data\\telemetry\\P-2.csv"
+  },
+  {
+    "chan_id": "A-8",
+    "spacecraft": "SMAP",
+    "num_values": 8375,
+    "path": "C:\\Users\\My Computer\\OneDrive\\Desktop\\SentinelOps\\mission-ops-agent\\data\\telemetry\\A-8.csv"
+  },
+  {
+    "chan_id": "A-9",
+    "spacecraft": "SMAP",
+    "num_values": 8434,
+    "path": "C:\\Users\\My Computer\\OneDrive\\Desktop\\SentinelOps\\mission-ops-agent\\data\\telemetry\\A-9.csv"
+  },
+  {
+    "chan_id": "F-3",
+    "spacecraft": "SMAP",
+    "num_values": 8376,
+    "path": "C:\\Users\\My Computer\\OneDrive\\Desktop\\SentinelOps\\mission-ops-agent\\data\\telemetry\\F-3.csv"
+  },
+  {
+    "chan_id": "M-6",
+    "spacecraft": "MSL",
+    "num_values": 2049,
+    "path": "C:\\Users\\My Computer\\OneDrive\\Desktop\\SentinelOps\\mission-ops-agent\\data\\telemetry\\M-6.csv"
+  },
+  {
+    "chan_id": "M-1",
+    "spacecraft": "MSL",
+    "num_values": 2277,
+    "path": "C:\\Users\\My Computer\\OneDrive\\Desktop\\SentinelOps\\mission-ops-agent\\data\\telemetry\\M-1.csv"
+  },
+  {
+    "chan_id": "M-2",
+    "spacecraft": "MSL",
+    "num_values": 2277,
+    "path": "C:\\Users\\My Computer\\OneDrive\\Desktop\\SentinelOps\\mission-ops-agent\\data\\telemetry\\M-2.csv"
+  },
+  {
+    "chan_id": "S-2",
+    "spacecraft": "MSL",
+    "num_values": 1827,
+    "path": "C:\\Users\\My Computer\\OneDrive\\Desktop\\SentinelOps\\mission-ops-agent\\data\\telemetry\\S-2.csv"
+  },
+  {
+    "chan_id": "P-10",
+    "spacecraft": "MSL",
+    "num_values": 6100,
+    "path": "C:\\Users\\My Computer\\OneDrive\\Desktop\\SentinelOps\\mission-ops-agent\\data\\telemetry\\P-10.csv"
+  },
+  {
+    "chan_id": "T-4",
+    "spacecraft": "MSL",
+    "num_values": 2217,
+    "path": "C:\\Users\\My Computer\\OneDrive\\Desktop\\SentinelOps\\mission-ops-agent\\data\\telemetry\\T-4.csv"
+  },
+  {
+    "chan_id": "T-5",
+    "spacecraft": "MSL",
+    "num_values": 2218,
+    "path": "C:\\Users\\My Computer\\OneDrive\\Desktop\\SentinelOps\\mission-ops-agent\\data\\telemetry\\T-5.csv"
+  },
+  {
+    "chan_id": "F-7",
+    "spacecraft": "MSL",
+    "num_values": 5054,
+    "path": "C:\\Users\\My Computer\\OneDrive\\Desktop\\SentinelOps\\mission-ops-agent\\data\\telemetry\\F-7.csv"
+  },
+  {
+    "chan_id": "M-3",
+    "spacecraft": "MSL",
+    "num_values": 2127,
+    "path": "C:\\Users\\My Computer\\OneDrive\\Desktop\\SentinelOps\\mission-ops-agent\\data\\telemetry\\M-3.csv"
+  },
+  {
+    "chan_id": "M-4",
+    "spacecraft": "MSL",
+    "num_values": 2038,
+    "path": "C:\\Users\\My Computer\\OneDrive\\Desktop\\SentinelOps\\mission-ops-agent\\data\\telemetry\\M-4.csv"
+  },
+  {
+    "chan_id": "M-5",
+    "spacecraft": "MSL",
+    "num_values": 2303,
+    "path": "C:\\Users\\My Computer\\OneDrive\\Desktop\\SentinelOps\\mission-ops-agent\\data\\telemetry\\M-5.csv"
+  },
+  {
+    "chan_id": "P-15",
+    "spacecraft": "MSL",
+    "num_values": 2856,
+    "path": "C:\\Users\\My Computer\\OneDrive\\Desktop\\SentinelOps\\mission-ops-agent\\data\\telemetry\\P-15.csv"
+  },
+  {
+    "chan_id": "C-1",
+    "spacecraft": "MSL",
+    "num_values": 2264,
+    "path": "C:\\Users\\My Computer\\OneDrive\\Desktop\\SentinelOps\\mission-ops-agent\\data\\telemetry\\C-1.csv"
+  },
+  {
+    "chan_id": "C-2",
+    "spacecraft": "MSL",
+    "num_values": 2051,
+    "path": "C:\\Users\\My Computer\\OneDrive\\Desktop\\SentinelOps\\mission-ops-agent\\data\\telemetry\\C-2.csv"
+  },
+  {
+    "chan_id": "T-12",
+    "spacecraft": "MSL",
+    "num_values": 2430,
+    "path": "C:\\Users\\My Computer\\OneDrive\\Desktop\\SentinelOps\\mission-ops-agent\\data\\telemetry\\T-12.csv"
+  },
+  {
+    "chan_id": "T-13",
+    "spacecraft": "MSL",
+    "num_values": 2430,
+    "path": "C:\\Users\\My Computer\\OneDrive\\Desktop\\SentinelOps\\mission-ops-agent\\data\\telemetry\\T-13.csv"
+  },
+  {
+    "chan_id": "F-4",
+    "spacecraft": "MSL",
+    "num_values": 3422,
+    "path": "C:\\Users\\My Computer\\OneDrive\\Desktop\\SentinelOps\\mission-ops-agent\\data\\telemetry\\F-4.csv"
+  },
+  {
+    "chan_id": "F-5",
+    "spacecraft": "MSL",
+    "num_values": 3922,
+    "path": "C:\\Users\\My Computer\\OneDrive\\Desktop\\SentinelOps\\mission-ops-agent\\data\\telemetry\\F-5.csv"
+  },
+  {
+    "chan_id": "D-14",
+    "spacecraft": "MSL",
+    "num_values": 2625,
+    "path": "C:\\Users\\My Computer\\OneDrive\\Desktop\\SentinelOps\\mission-ops-agent\\data\\telemetry\\D-14.csv"
+  },
+  {
+    "chan_id": "T-9",
+    "spacecraft": "MSL",
+    "num_values": 1096,
+    "path": "C:\\Users\\My Computer\\OneDrive\\Desktop\\SentinelOps\\mission-ops-agent\\data\\telemetry\\T-9.csv"
+  },
+  {
+    "chan_id": "P-14",
+    "spacecraft": "MSL",
+    "num_values": 6100,
+    "path": "C:\\Users\\My Computer\\OneDrive\\Desktop\\SentinelOps\\mission-ops-agent\\data\\telemetry\\P-14.csv"
+  },
+  {
+    "chan_id": "T-8",
+    "spacecraft": "MSL",
+    "num_values": 1519,
+    "path": "C:\\Users\\My Computer\\OneDrive\\Desktop\\SentinelOps\\mission-ops-agent\\data\\telemetry\\T-8.csv"
+  },
+  {
+    "chan_id": "P-11",
+    "spacecraft": "MSL",
+    "num_values": 3535,
+    "path": "C:\\Users\\My Computer\\OneDrive\\Desktop\\SentinelOps\\mission-ops-agent\\data\\telemetry\\P-11.csv"
+  },
+  {
+    "chan_id": "D-15",
+    "spacecraft": "MSL",
+    "num_values": 2158,
+    "path": "C:\\Users\\My Computer\\OneDrive\\Desktop\\SentinelOps\\mission-ops-agent\\data\\telemetry\\D-15.csv"
+  },
+  {
+    "chan_id": "D-16",
+    "spacecraft": "MSL",
+    "num_values": 2191,
+    "path": "C:\\Users\\My Computer\\OneDrive\\Desktop\\SentinelOps\\mission-ops-agent\\data\\telemetry\\D-16.csv"
+  },
+  {
+    "chan_id": "M-7",
+    "spacecraft": "MSL",
+    "num_values": 2156,
+    "path": "C:\\Users\\My Computer\\OneDrive\\Desktop\\SentinelOps\\mission-ops-agent\\data\\telemetry\\M-7.csv"
+  },
+  {
+    "chan_id": "F-8",
+    "spacecraft": "MSL",
+    "num_values": 2487,
+    "path": "C:\\Users\\My Computer\\OneDrive\\Desktop\\SentinelOps\\mission-ops-agent\\data\\telemetry\\F-8.csv"
+  }
+]
